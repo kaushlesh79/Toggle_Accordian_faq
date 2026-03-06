@@ -26,4 +26,5 @@
   width: 95%;
   padding: 3px;
   border-bottom: 1px solid black;
+  cursor: pointer;
 }
